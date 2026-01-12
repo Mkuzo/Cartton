@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const characters = [ { name: "Tom", type: "cat" }, { name: "Jerry", type: "mouse" }, { name: "Nemo", type: "fish" }, { name: "Simba", type: "lion" } ];
+        function finding(){
+            const chara = characters.find(function(response){
+                return response.name === "Nemo";
+            })
+            console.log(chara)
+        }
+        finding()
+    </script>
+</body>
+</html>
